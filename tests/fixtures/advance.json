@@ -1,0 +1,24 @@
+{
+  "previous": {
+    "schema": 1,
+    "source": "paramountplus",
+    "profile": "SRIKANTH",
+    "captured_at": "2027-01-01T12:00:00Z",
+    "row_found": true,
+    "cards": [
+      {"kind": "show", "title": "Example Show", "season": 1, "episode": 1, "status": "in_progress", "minutes_left": 20, "progress": 0.55},
+      {"kind": "show", "title": "Other Show", "season": 1, "episode": 1, "status": "in_progress", "minutes_left": 10, "progress": 0.7}
+    ]
+  },
+  "current": {
+    "schema": 1,
+    "source": "paramountplus",
+    "profile": "SRIKANTH",
+    "captured_at": "2027-01-01T18:00:00Z",
+    "row_found": true,
+    "cards": [
+      {"kind": "show", "title": "Example Show", "season": 1, "episode": 4, "status": "in_progress", "minutes_left": 5, "progress": 0.85},
+      {"kind": "show", "title": "Other Show", "season": 1, "episode": 1, "status": "in_progress", "minutes_left": 5, "progress": 0.8}
+    ]
+  }
+}
