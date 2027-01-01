@@ -1,0 +1,40 @@
+name: watchbridge
+
+services:
+  watchbridge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: watchbridge:local
+    container_name: watchbridge
+    env_file:
+      - .env
+    environment:
+      WATCHBRIDGE_DATA_DIR: /data
+      WATCHBRIDGE_PROFILE_DIR: /profile
+      PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+    ports:
+      - "${WATCHBRIDGE_NOVNC_BIND:-127.0.0.1}:${WATCHBRIDGE_NOVNC_PORT:-6080}:6080"
+    volumes:
+      - watchbridge_data:/data
+      - watchbridge_profile:/profile
+    restart: unless-stopped
+    init: true
+    user: "1000:1000"
+    working_dir: /app
+    shm_size: 512m
+    mem_limit: 2147483648
+    memswap_limit: 3221225472
+    stop_grace_period: 45s
+    healthcheck:
+      test: ["CMD", "python", "-m", "watchbridge.cli", "health"]
+      interval: 30s
+      timeout: 8s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  watchbridge_data:
+    name: watchbridge_data
+  watchbridge_profile:
+    name: watchbridge_profile

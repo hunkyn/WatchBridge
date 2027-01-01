@@ -1,0 +1,21 @@
+{
+  "previous": {
+    "schema": 1,
+    "source": "paramountplus",
+    "profile": "SRIKANTH",
+    "captured_at": "2027-01-01T12:00:00Z",
+    "row_found": true,
+    "cards": [
+      {"kind": "movie", "title": "Nearly Done Movie", "status": "in_progress", "minutes_left": 4, "progress": 0.96},
+      {"kind": "movie", "title": "Still Early Movie", "status": "in_progress", "minutes_left": 6, "progress": 0.92}
+    ]
+  },
+  "current": {
+    "schema": 1,
+    "source": "paramountplus",
+    "profile": "SRIKANTH",
+    "captured_at": "2027-01-01T18:00:00Z",
+    "row_found": true,
+    "cards": []
+  }
+}

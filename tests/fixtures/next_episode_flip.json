@@ -1,0 +1,22 @@
+{
+  "previous": {
+    "schema": 1,
+    "source": "paramountplus",
+    "profile": "SRIKANTH",
+    "captured_at": "2027-01-01T12:00:00Z",
+    "row_found": true,
+    "cards": [
+      {"kind": "show", "title": "Flip Show", "season": 1, "episode": 1, "episode_title": "Pilot", "status": "in_progress", "minutes_left": 3, "progress": 0.95}
+    ]
+  },
+  "current": {
+    "schema": 1,
+    "source": "paramountplus",
+    "profile": "SRIKANTH",
+    "captured_at": "2027-01-01T18:00:00Z",
+    "row_found": true,
+    "cards": [
+      {"kind": "show", "title": "Flip Show", "season": 1, "episode": 2, "episode_title": "Second", "status": "next_episode", "minutes_left": null, "progress": 0.0}
+    ]
+  }
+}
